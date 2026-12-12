@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>אלון מנחם — תיקון כרטיסים אלקטרוניים</title>
+  <title>אלון מנחם — תיקון כרטיסים אלקטרוניים מכל הסוגים</title>
   <style>
     :root {
       --bg-dark: #0b1912;
@@ -26,21 +26,21 @@
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg-dark);
       color: var(--text-main);
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
     }
 
     .hero {
       position: relative;
-      background: linear-gradient(180deg, rgba(11, 25, 18, 0.72) 0%, rgba(11, 25, 18, 0.96) 100%),
-                  url("Business profile picture – V1.jpg") center / cover no-repeat;
+      background: linear-gradient(180deg, rgba(11, 25, 18, 0.74) 0%, rgba(11, 25, 18, 0.96) 100%),
+                  url("Business profile picture – V1.jpeg") center / cover no-repeat;
       padding: 64px 20px 48px;
       text-align: center;
       border-bottom: 1px solid var(--border);
     }
 
     .container {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
     }
 
@@ -112,7 +112,7 @@
     }
 
     section {
-      padding: 40px 20px;
+      padding: 36px 20px;
     }
 
     h2 {
@@ -130,28 +130,64 @@
       margin-bottom: 18px;
     }
 
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
+    .card p + p {
+      margin-top: 10px;
     }
 
-    .service-item {
+    .styled-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .styled-list li {
+      position: relative;
+      padding-right: 22px;
+      color: var(--text-main);
+    }
+
+    .styled-list li::before {
+      content: "•";
+      position: absolute;
+      right: 4px;
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 1.2rem;
+      line-height: 1.4;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .highlight-box {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 16px;
-    }
-
-    .service-item h3 {
-      font-size: 1.05rem;
-      margin-bottom: 6px;
+      text-align: center;
+      font-weight: 700;
       color: #9bf5bb;
     }
 
-    .service-item p {
-      font-size: 0.95rem;
-      color: var(--text-muted);
+    .stock-banner {
+      background: linear-gradient(135deg, rgba(31, 92, 54, 0.45), rgba(18, 38, 28, 0.95));
+      border: 1px solid rgba(37, 211, 102, 0.4);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #d7fbe3;
     }
 
     .cards-gallery {
@@ -205,14 +241,14 @@
 <body>
   <header class="hero">
     <div class="container">
-      <div class="badge">תיאום מראש בלבד • ללא קבלת קהל מזדמנת</div>
+      <div class="badge">קבלת קהל בתיאום מראש בלבד</div>
       <h1>אלון מנחם</h1>
-      <p class="subtitle">תיקון כרטיסים אלקטרוניים ואבחון תקלות במעבדה</p>
+      <p class="subtitle">תיקון כרטיסים אלקטרוניים מכל הסוגים</p>
 
       <div class="cta-group">
         <a
           class="btn btn-wa"
-          href="https://wa.me/972508306200?text=%D7%94%D7%99%D7%99%20%D7%90%D7%9C%D7%95%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99"
+          href="https://wa.me/972508306200?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%91%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -226,30 +262,59 @@
 
   <main class="container">
     <section>
-      <h2>איך זה עובד</h2>
+      <h2>אודות והסמכות</h2>
       <div class="card">
+        <p><strong>שלום רב,</strong></p>
         <p>
-          העבודה מתבצעת מול לקוחות פרטיים ועסקיים ב<strong>תיאום מראש בלבד</strong> — לא מפורסמת כתובת להגעה ללא תיאום מוקדם.
-          לפתיחת פנייה מהירה, שלחו הודעה ב-WhatsApp Business (מומלץ לצרף תמונה ברורה של הכרטיס ותיאור התקלה), או צרו קשר טלפוני או במייל.
+          אלון מנחם, מהנדס חשמל ואלקטרוניקה, המתמחה בתיקון כרטיסים אלקטרוניים. בעל ניסיון ארוך שנים בטכנאות ושירותי הנדסה.
         </p>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 12px; color: #9bf5bb;">הסמכות והתמחות</h3>
+        <ul class="styled-list">
+          <li>בוגר תואר ראשון (.B.Sc) בהנדסת חשמל ואלקטרוניקה בהצטיינות (Cum Laude), המכון הטכנולוגי חולון (HIT)</li>
+          <li>בוגר קורס RF & Microwave Engineering מטעם Interlligent (100 שעות עיוניות + 36 שעות מעבדה)</li>
+          <li>בוגר קורס טכנאי שירות בקירור ומיזוג אוויר (260 שעות), מכללת אורט סינגאלובסקי תל אביב</li>
+          <li>מתמחה בתכנון ותיקון של מעגלים מודפסים לשוק הפרטי והתעשייתי</li>
+          <li>מתמחה במערכות אלקטרומכניות</li>
+        </ul>
       </div>
     </section>
 
     <section>
-      <h2>שירותי המעבדה</h2>
-      <div class="services-grid">
-        <div class="service-item">
-          <h3>אבחון תקלות רכיבים</h3>
-          <p>בדיקה שיטתית של מעגלים, ספקי כוח, מסילות ואותות לאיתור מקור התקלה.</p>
+      <h2>שירותי תיקון ומעבדה</h2>
+      <div class="two-col">
+        <div class="card">
+          <h3 style="margin-bottom: 12px; color: #9bf5bb;">סוגי תיקונים</h3>
+          <ul class="styled-list">
+            <li>תיקון למגוון כרטיסים בתעשייה</li>
+            <li>תיקון כל סוגי הבקרים</li>
+            <li>תיקון דרייברים וספקי כוח</li>
+            <li>שיפוץ ותיקון טיימרים</li>
+            <li>שיפוץ והחלפת כל סוגי הרכיבים</li>
+          </ul>
         </div>
-        <div class="service-item">
-          <h3>תיקון כרטיסים אלקטרוניים</h3>
-          <p>שיקום כרטיסי בקרה וציוד אלקטרוני במקום החלפת מכלול שלם יקר.</p>
+
+        <div class="card">
+          <h3 style="margin-bottom: 12px; color: #9bf5bb;">אופן הפעילות ויצירת קשר</h3>
+          <p>
+            קבלת שירות מתבצעת לאחר תיאום מראש בוואטסאף — המעבדה ממוקמת בבורסה ברמת גן ולא מקבלת קהל ללא תיאום מוקדם.
+          </p>
+          <p>
+            לפנייה ותיאום ניתן לפנות ב-WhatsApp Business, בשיחת טלפון או במייל.
+          </p>
         </div>
-        <div class="service-item">
-          <h3>עבודות הלחמה מדויקות</h3>
-          <p>טיפול ברכיבים רגישים, מחברים ופדים שנפגעו תחת תיאום מוקדם.</p>
-        </div>
+      </div>
+
+      <div class="highlights">
+        <div class="highlight-box">מעבדה מתקדמת</div>
+        <div class="highlight-box">חלפים מקוריים</div>
+        <div class="highlight-box">שירות מהיר ואמין</div>
+      </div>
+
+      <div class="stock-banner">
+        מאגר זמין של למעלה ממיליון רכיבים המאפשר תיקון מהיר וזמין!
       </div>
     </section>
 
@@ -272,20 +337,19 @@
             <figcaption>חזית כרטיס הביקור</figcaption>
           </figure>
           <figure>
-            <img src="Business card – Back.jpg" alt="גב כרטיס הביקור וברקוד QR" />
+            <img src="Business card – Back.png" alt="גב כרטיס הביקור וברקוד QR" />
             <figcaption>גב הכרטיס וברקוד QR</figcaption>
           </figure>
         </div>
         <div class="links-list">
           <a href="https://alonmenahem360.github.io/Alon-s-Electronics-Lab/" target="_blank" rel="noopener noreferrer">האתר באנגלית (GitHub)</a>
-          <a href="https://page.activetrail.biz/alon_menahem" target="_blank" rel="noopener noreferrer">עמוד אקטיב טרייל</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>© אלון מנחם — תיקון כרטיסים אלקטרוניים | בתיאום מראש בלבד (טלפון / WhatsApp / מייל)</p>
+    <p>© אלון מנחם — תיקון כרטיסים אלקטרוניים מכל הסוגים | 050-8306200 | WhatsApp | alonmenahem360@gmail.com</p>
   </footer>
 </body>
 </html>
