@@ -33,7 +33,7 @@
     .hero {
       position: relative;
       background: linear-gradient(180deg, rgba(11, 25, 18, 0.72) 0%, rgba(11, 25, 18, 0.96) 100%),
-                  url("1000312056.jpg") center / cover no-repeat;
+                  url("Business profile picture – V1.jpg") center / cover no-repeat;
       padding: 64px 20px 48px;
       text-align: center;
       border-bottom: 1px solid var(--border);
@@ -154,23 +154,36 @@
       color: var(--text-muted);
     }
 
-    .qr-preview {
+    .cards-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .cards-gallery figure {
       text-align: center;
     }
 
-    .qr-preview img {
-      max-width: 100%;
-      width: 420px;
+    .cards-gallery img {
+      width: 100%;
       border-radius: 12px;
       border: 1px solid var(--border);
-      margin-top: 12px;
+      display: block;
+    }
+
+    .cards-gallery figcaption {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
     }
 
     .links-list {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-top: 12px;
+      margin-top: 16px;
+      justify-content: center;
     }
 
     .links-list a {
@@ -199,14 +212,14 @@
       <div class="cta-group">
         <a
           class="btn btn-wa"
-          href="https://wa.me/972508306200?text=%D7%94%D7%99%D7%99%20%D7%90%D7%9C%D7%95%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%90%D7%9C%D7%A7%D7%98%D7%%A8%D7%95%D7%A0%D7%99"
+          href="https://wa.me/972508306200?text=%D7%94%D7%99%D7%99%20%D7%90%D7%9C%D7%95%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99"
           target="_blank"
           rel="noopener noreferrer"
         >
           שליחת הודעה ב-WhatsApp Business
         </a>
         <a class="btn btn-secondary" href="tel:+972508306200">שיחת טלפון: 050-8306200</a>
-        <a class="btn btn-secondary" href="mailto:YOUR_EMAIL@example.com">שליחת מייל</a>
+        <a class="btn btn-secondary" href="mailto:alonmenahem360@gmail.com">שליחת מייל</a>
       </div>
     </div>
   </header>
@@ -217,7 +230,7 @@
       <div class="card">
         <p>
           העבודה מתבצעת מול לקוחות פרטיים ועסקיים ב<strong>תיאום מראש בלבד</strong> — לא מפורסמת כתובת להגעה ללא תיאום מוקדם.
-          לפתיחת פנייה מהירה, שלחו הודעה ב-WhatsApp Business (מומלץ לצרף תמונה ברורה של הכרטיס ותיאור התקלה), או צרו קשר טלפוני / במייל.
+          לפתיחת פנייה מהירה, שלחו הודעה ב-WhatsApp Business (מומלץ לצרף תמונה ברורה של הכרטיס ותיאור התקלה), או צרו קשר טלפוני או במייל.
         </p>
       </div>
     </section>
@@ -251,11 +264,19 @@
     </section>
 
     <section>
-      <h2>כרטיס QR וקישורים נוספים</h2>
-      <div class="card qr-preview">
-        <p>סריקת הברקוד מובילה ישירות לעמוד זה:</p>
-        <img src="1000312058.png" alt="ברקוד QR — תיקון כרטיסים אלקטרוניים" />
-        <div class="links-list" style="justify-content: center; margin-top: 18px;">
+      <h2>כרטיס ביקור דיגיטלי וקישורים</h2>
+      <div class="card">
+        <div class="cards-gallery">
+          <figure>
+            <img src="Business card - Front.jpg" alt="חזית כרטיס הביקור — אלון מנחם" />
+            <figcaption>חזית כרטיס הביקור</figcaption>
+          </figure>
+          <figure>
+            <img src="Business card – Back.jpg" alt="גב כרטיס הביקור וברקוד QR" />
+            <figcaption>גב הכרטיס וברקוד QR</figcaption>
+          </figure>
+        </div>
+        <div class="links-list">
           <a href="https://alonmenahem360.github.io/Alon-s-Electronics-Lab/" target="_blank" rel="noopener noreferrer">האתר באנגלית (GitHub)</a>
           <a href="https://page.activetrail.biz/alon_menahem" target="_blank" rel="noopener noreferrer">עמוד אקטיב טרייל</a>
         </div>
