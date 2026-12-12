@@ -1,14 +1,270 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting...</title>
-    <script type="text/javascript">
-        // window.location.href = "https://page.activetrail.biz/alon_menahem";
-        window.location.href = "https://wa.me/972508306200?text=%D7%94%D7%99%D7%99,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%A2%D7%A1%D7%A7";
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>אלון מנחם — תיקון כרטיסים אלקטרוניים</title>
+  <style>
+    :root {
+      --bg-dark: #0b1912;
+      --bg-card: #12261c;
+      --accent: #25d366;
+      --accent-hover: #1ebe5d;
+      --pcb-green: #1f5c36;
+      --text-main: #f4f7f5;
+      --text-muted: #b7c9be;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .hero {
+      position: relative;
+      background: linear-gradient(180deg, rgba(11, 25, 18, 0.72) 0%, rgba(11, 25, 18, 0.96) 100%),
+                  url("1000312056.jpg") center / cover no-repeat;
+      padding: 64px 20px 48px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(37, 211, 102, 0.14);
+      border: 1px solid rgba(37, 211, 102, 0.45);
+      color: #8ef0b0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: clamp(1.15rem, 3vw, 1.5rem);
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-wa {
+      background-color: var(--accent);
+      color: #062110;
+      font-size: 1.08rem;
+      padding: 15px 26px;
+    }
+
+    .btn-wa:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+      border-right: 4px solid var(--accent);
+      padding-right: 12px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .service-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .service-item h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #9bf5bb;
+    }
+
+    .service-item p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .qr-preview {
+      text-align: center;
+    }
+
+    .qr-preview img {
+      max-width: 100%;
+      width: 420px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-top: 12px;
+    }
+
+    .links-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .links-list a {
+      color: #8ef0b0;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(142, 240, 176, 0.5);
+      padding-bottom: 2px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px 44px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
 </head>
 <body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">תיאום מראש בלבד • ללא קבלת קהל מזדמנת</div>
+      <h1>אלון מנחם</h1>
+      <p class="subtitle">תיקון כרטיסים אלקטרוניים ואבחון תקלות במעבדה</p>
+
+      <div class="cta-group">
+        <a
+          class="btn btn-wa"
+          href="https://wa.me/972508306200?text=%D7%94%D7%99%D7%99%20%D7%90%D7%9C%D7%95%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%90%D7%9C%D7%A7%D7%98%D7%%A8%D7%95%D7%A0%D7%99"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          שליחת הודעה ב-WhatsApp Business
+        </a>
+        <a class="btn btn-secondary" href="tel:+972508306200">שיחת טלפון: 050-8306200</a>
+        <a class="btn btn-secondary" href="mailto:YOUR_EMAIL@example.com">שליחת מייל</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>איך זה עובד</h2>
+      <div class="card">
+        <p>
+          העבודה מתבצעת מול לקוחות פרטיים ועסקיים ב<strong>תיאום מראש בלבד</strong> — לא מפורסמת כתובת להגעה ללא תיאום מוקדם.
+          לפתיחת פנייה מהירה, שלחו הודעה ב-WhatsApp Business (מומלץ לצרף תמונה ברורה של הכרטיס ותיאור התקלה), או צרו קשר טלפוני / במייל.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>שירותי המעבדה</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <h3>אבחון תקלות רכיבים</h3>
+          <p>בדיקה שיטתית של מעגלים, ספקי כוח, מסילות ואותות לאיתור מקור התקלה.</p>
+        </div>
+        <div class="service-item">
+          <h3>תיקון כרטיסים אלקטרוניים</h3>
+          <p>שיקום כרטיסי בקרה וציוד אלקטרוני במקום החלפת מכלול שלם יקר.</p>
+        </div>
+        <div class="service-item">
+          <h3>עבודות הלחמה מדויקות</h3>
+          <p>טיפול ברכיבים רגישים, מחברים ופדים שנפגעו תחת תיאום מוקדם.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>ביקורות מלקוחות בגוגל</h2>
+      <div class="card">
+        <!-- כאן מדביקים את קוד הווידג'ט לביקורות גוגל (למשל Elfsight / SociableKIT) כדי שיתעדכן אוטומטית -->
+        <p style="color: var(--text-muted);">
+          כאן יופיעו הביקורות העדכניות מגוגל לאחר הדבקת קוד הווידג'ט.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>כרטיס QR וקישורים נוספים</h2>
+      <div class="card qr-preview">
+        <p>סריקת הברקוד מובילה ישירות לעמוד זה:</p>
+        <img src="1000312058.png" alt="ברקוד QR — תיקון כרטיסים אלקטרוניים" />
+        <div class="links-list" style="justify-content: center; margin-top: 18px;">
+          <a href="https://alonmenahem360.github.io/Alon-s-Electronics-Lab/" target="_blank" rel="noopener noreferrer">האתר באנגלית (GitHub)</a>
+          <a href="https://page.activetrail.biz/alon_menahem" target="_blank" rel="noopener noreferrer">עמוד אקטיב טרייל</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© אלון מנחם — תיקון כרטיסים אלקטרוניים | בתיאום מראש בלבד (טלפון / WhatsApp / מייל)</p>
+  </footer>
 </body>
 </html>
